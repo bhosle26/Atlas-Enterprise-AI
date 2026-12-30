@@ -183,11 +183,9 @@ Open the application in your browser:
 
 http://127.0.0.1:8000
 
-Live Demo
 Live Website: https://atlas-enterprise-ai-gemini.onrender.com
 
-GitHub Repository:https://github.com/bhosle26/Atlas-Enterprise-AI
-
+GitHub Repository: https://github.com/bhosle26/Atlas-Enterprise-AI
 How It Works
 
 ## How It Works
