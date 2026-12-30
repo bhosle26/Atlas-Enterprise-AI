@@ -185,8 +185,8 @@ http://127.0.0.1:8000
 
 Live Website: https://atlas-enterprise-ai-gemini.onrender.com
 
-GitHub Repository: https://github.com/bhosle26/Atlas-Enterprise-AI
-How It Works
+
+
 
 ## How It Works
 
